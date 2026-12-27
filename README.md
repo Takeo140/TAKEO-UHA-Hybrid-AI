@@ -78,3 +78,12 @@ per token. Measured on CPU vs a d_model=128 3-layer Transformer baseline:
 physical RMSE **0.001997** vs 0.002114 with **9.0x fewer MACs/token**;
 generative val loss **1.453** vs 1.692 with **4.1x fewer MACs/token**.
 Joules are not measured; MACs and latency are. Synthetic/small-scale only.
+
+## Proof
+Machine-checked invariants of the arithmetic core are in [proof/](proof/README.md). Learning and accuracy are measured, not proved.
+
+## License
+Apache-2.0. See [LICENSE](LICENSE).
+
+
+
